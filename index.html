@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cetekan Lampu</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body class="bg-black text-white">
+    <div class="container">
+      <h1>Latihan JS Pada Saklar Lampu</h1>
+
+      <!-- Awal Grup Lampu Kamar -->
+      <div class="room card mb-3 bg-black text-white" id="kamar">
+        <div class="card-header d-flex align-items-center gap-3">
+          <div class="form-check form-switch m-0">
+            <input
+              class="saklar-room form-check-input"
+              type="checkbox"
+              role="switch"
+              id="saklarKamar"
+            />
+            <label class="form-check-label" for="saklarKamar"
+              >Lampu ZAMZAMI</label
+            >
+          </div>
+        </div>
+
+        <div class="card-body bg-black text-white">
+          <div class="row justify-content-center text-center">
+            <!-- Lampu 1 -->
+            <div class="items bg-black text-white col-4">
+              <figure class="bg-black text-white">
+                <img
+                  src="./assets/image/off.gif"
+                  alt="lampu-mati"
+                  class="img-thumbnail lampu bg-black"
+                />
+                <figcaption class="blockquote-footer pt-4">
+                  Status:
+                  <span class="statusText">Ghaib</span>
+                </figcaption>
+              </figure>
+
+              <div class="form-check form-switch d-flex justify-content-center">
+                <input
+                  class="form-check-input tombol"
+                  type="checkbox"
+                  role="switch"
+                />
+              </div>
+            </div>
+            <!-- Akhir Lampu 1 -->
+            <!-- Lampu 1 -->
+            <div class="items col-4">
+              <figure>
+                <img
+                  src="./assets/image/off.gif"
+                  alt="lampu-mati"
+                  class="img-thumbnail lampu bg-black"
+                />
+                <figcaption class="blockquote-footer pt-4">
+                  Status:
+                  <span class="statusText">Ghaib</span>
+                </figcaption>
+              </figure>
+
+              <div class="form-check form-switch d-flex justify-content-center">
+                <input
+                  class="form-check-input tombol"
+                  type="checkbox"
+                  role="switch"
+                />
+              </div>
+            </div>
+            <!-- Akhir Lampu 1 -->
+            <!-- Lampu 1 -->
+            <div class="items col-4">
+              <figure>
+                <img
+                  src="./assets/image/off.gif"
+                  alt="lampu-mati"
+                  class="img-thumbnail lampu bg-black"
+                />
+                <figcaption class="blockquote-footer pt-4">
+                  Status:
+                  <span class="statusText">Ghaib</span>
+                </figcaption>
+              </figure>
+
+              <div class="form-check form-switch d-flex justify-content-center">
+                <input
+                  class="form-check-input tombol"
+                  type="checkbox"
+                  role="switch"
+                />
+              </div>
+            </div>
+            <!-- Akhir Lampu 1 -->
+          </div>
+        </div>
+      </div>
+      <!-- Akhir Grup Lampu Kamar -->
+
+      <!-- Awal Grup Lampu Dapur -->
+      <div class="room card bg-black text-white mb-3" id="dapur">
+        <div class="card-header d-flex align-items-center gap-3">
+          <div class="form-check form-switch m-0">
+            <input
+              class="saklar-room form-check-input"
+              type="checkbox"
+              role="switch"
+              id="saklarDapur"
+            />
+            <label class="form-check-label" for="saklarDapur"
+              >Lampu Om KAMIL</label
+            >
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="row justify-content-center text-center">
+            <!-- Lampu 1 -->
+            <div class="items col-3">
+              <figure>
+                <img
+                  src="./assets/image/off.gif"
+                  alt="lampu-mati"
+                  class="img-thumbnail lampu bg-black"
+                />
+                <figcaption class="blockquote-footer pt-4">
+                  Status:
+                  <span class="statusText">Ghaib</span>
+                </figcaption>
+              </figure>
+
+              <div class="form-check form-switch d-flex justify-content-center">
+                <input
+                  class="form-check-input tombol"
+                  type="checkbox"
+                  role="switch"
+                />
+              </div>
+            </div>
+            <!-- Akhir Lampu 1 -->
+            <!-- Lampu 1 -->
+            <div class="items col-3">
+              <figure>
+                <img
+                  src="./assets/image/off.gif"
+                  alt="lampu-mati"
+                  class="img-thumbnail lampu bg-black"
+                />
+                <figcaption class="blockquote-footer pt-4">
+                  Status:
+                  <span class="statusText">Ghaib</span>
+                </figcaption>
+              </figure>
+
+              <div class="form-check form-switch d-flex justify-content-center">
+                <input
+                  class="form-check-input tombol"
+                  type="checkbox"
+                  role="switch"
+                />
+              </div>
+            </div>
+            <!-- Akhir Lampu 1 -->
+            <!-- Lampu 1 -->
+            <div class="items col-3">
+              <figure>
+                <img
+                  src="./assets/image/off.gif"
+                  alt="lampu-mati"
+                  class="img-thumbnail lampu bg-black"
+                />
+                <figcaption class="blockquote-footer pt-4">
+                  Status:
+                  <span class="statusText">Ghaib</span>
+                </figcaption>
+              </figure>
+
+              <div class="form-check form-switch d-flex justify-content-center">
+                <input
+                  class="form-check-input tombol"
+                  type="checkbox"
+                  role="switch"
+                />
+              </div>
+            </div>
+            <!-- Akhir Lampu 1 -->
+            <!-- Lampu 1 -->
+            <div class="items col-3">
+              <figure>
+                <img
+                  src="./assets/image/off.gif"
+                  alt="lampu-mati"
+                  class="img-thumbnail lampu bg-black"
+                />
+                <figcaption class="blockquote-footer pt-4">
+                  Status:
+                  <span class="statusText">Ghaib</span>
+                </figcaption>
+              </figure>
+
+              <div class="form-check form-switch d-flex justify-content-center">
+                <input
+                  class="form-check-input tombol"
+                  type="checkbox"
+                  role="switch"
+                />
+              </div>
+            </div>
+            <!-- Akhir Lampu 1 -->
+          </div>
+        </div>
+      </div>
+      <!-- Akhir Grup Lampu Dapur -->
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
